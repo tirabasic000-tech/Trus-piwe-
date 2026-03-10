@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASTERPOV</title>
+
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.page {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  background: #000;
+}
+
+/* TOP BANNER */
+.banner {
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+/* VIDEO */
+.video-box {
+  width: 100%;
+}
+
+video {
+  width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  display: block;
+}
+
+/* BOTTOM BANNER */
+.banner-300 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0 30px;
+  width: 100%;
+}
+
+.banner-300 iframe {
+  max-width: 100%;
+}
+</style>
+</head>
+
+<body>
+
+<!-- POPUNDER -->
+<script src="https://possessedannihilation.com/4b/0e/9a/4b0e9ab24f8a8f345e613f591cbfe0e8.js"></script>
+
+<div class="page">
+
+  <!-- TOP 320x50 -->
+  <div class="banner">
+
+<script>
+  atOptions = {
+    'key' : 'f78f823196e67f28e0196d2dd973c545',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+
+<script src="https://possessedannihilation.com/f78f823196e67f28e0196d2dd973c545/invoke.js"></script>
+
+  </div>
+
+  <!-- VIDEO -->
+  <div class="video-box">
+    <video id="player" controls muted playsinline preload="metadata">
+      <source id="videoSource" src="" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- NATIVE BANNER -->
+  <div class="banner-300">
+
+<script async="async" data-cfasync="false"
+src="https://possessedannihilation.com/b319c9185805ec44fd0ce4a52dc8e60c/invoke.js"></script>
+
+<div id="container-b319c9185805ec44fd0ce4a52dc8e60c"></div>
+
+  </div>
+
+</div>
+
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  let video = params.get("v");
+
+  if (video) {
+    if (!video.startsWith("http")) {
+      video = "https://cdn.videy.co/" + video;
+    }
+  } else {
+    video = "https://cdn.videy.co/QCY4wUNX1.mp4";
+  }
+
+  document.getElementById("videoSource").src = video;
+  document.getElementById("player").load();
+})();
+</script>
+
+</body>
+</html>
